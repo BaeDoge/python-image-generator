@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="560" viewBox="0 0 1600 560" role="img" aria-labelledby="title desc">
+<title id="title">Threads Carousel Studio generation workflow</title><desc id="desc">Coupang Partners product discovery is combined with story planning, local GPU image generation, text and visual checks, composition, and optional publishing.</desc>
+<defs><marker id="arr" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M1 1L11 6L1 11Z" fill="#64748b"/></marker>
+<style>text{font-family:Inter,Arial,sans-serif;fill:#172033}.h{font-size:28px;font-weight:750}.sub{font-size:16px;fill:#64748b}.t{font-size:18px;font-weight:700}.d{font-size:15px;fill:#64748b}.num{font-size:14px;font-weight:800;fill:#fff}.k{font-size:13px;font-weight:800;letter-spacing:1.4px;fill:#ea580c}.card{fill:#fff;stroke:#dbe3ef;stroke-width:2}.blue{fill:#eff6ff;stroke:#93c5fd;stroke-width:2}.green{fill:#ecfdf5;stroke:#86efac;stroke-width:2}.arrow{stroke:#64748b;stroke-width:4;fill:none;marker-end:url(#arr)}</style></defs>
+<rect width="1600" height="560" rx="26" fill="#f7f9fc"/>
+<text x="58" y="65" class="k">PROJECT WORKFLOW</text><text x="58" y="110" class="h">Threads Carousel Studio generation workflow</text><text x="58" y="145" class="sub">Coupang Partners product discovery is combined with story planning, local GPU image generation, text and visual checks, composition, and optional publishing.</text>
+
+    <rect x="48" y="205" width="270" height="250" rx="18" class="blue"/>
+    <circle cx="82" cy="243" r="17" fill="#ea580c"/><text x="82" y="249" text-anchor="middle" class="num">1</text>
+    <text x="70" y="291" class="t">Choose product</text>
+    <text x="70" y="331" class="d">Coupang Partners</text><text x="70" y="361" class="d">Category or keyword</text><text x="70" y="391" class="d">Eligibility filters</text>
+    <path d="M318 330H341" class="arrow"/>
+  
+    <rect x="356" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="390" cy="243" r="17" fill="#ea580c"/><text x="390" y="249" text-anchor="middle" class="num">2</text>
+    <text x="378" y="291" class="t">Plan story</text>
+    <text x="378" y="331" class="d">Product facts</text><text x="378" y="361" class="d">Six-card storyboard</text><text x="378" y="391" class="d">Scene prompts</text>
+    <path d="M626 330H649" class="arrow"/>
+  
+    <rect x="664" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="698" cy="243" r="17" fill="#ea580c"/><text x="698" y="249" text-anchor="middle" class="num">3</text>
+    <text x="686" y="291" class="t">Verify text</text>
+    <text x="686" y="331" class="d">Unsupported claims</text><text x="686" y="361" class="d">Restricted wording</text><text x="686" y="391" class="d">Card consistency</text>
+    <path d="M934 330H957" class="arrow"/>
+  
+    <rect x="972" y="205" width="270" height="250" rx="18" class="card"/>
+    <circle cx="1006" cy="243" r="17" fill="#ea580c"/><text x="1006" y="249" text-anchor="middle" class="num">4</text>
+    <text x="994" y="291" class="t">Generate visuals</text>
+    <text x="994" y="331" class="d">Local SDXL candidates</text><text x="994" y="361" class="d">CLIP ranking</text><text x="994" y="391" class="d">Optional VLM review</text>
+    <path d="M1242 330H1265" class="arrow"/>
+  
+    <rect x="1280" y="205" width="270" height="250" rx="18" class="green"/>
+    <circle cx="1314" cy="243" r="17" fill="#ea580c"/><text x="1314" y="249" text-anchor="middle" class="num">5</text>
+    <text x="1302" y="291" class="t">Compose and post</text>
+    <text x="1302" y="331" class="d">Six final cards</text><text x="1302" y="361" class="d">verify.json / post.json</text><text x="1302" y="391" class="d">Optional Threads publish</text>
+    
+  
+<rect x="48" y="492" width="1490" height="42" rx="12" fill="#172033"/><text x="72" y="519" font-size="15" fill="#e2e8f0">Publishing is blocked by critical verification failures unless the explicit --force override is used.</text>
+</svg>
