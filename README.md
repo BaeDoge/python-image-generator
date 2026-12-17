@@ -20,33 +20,7 @@ The workflow combines product selection, LLM-assisted story planning, image gene
 
 ## Pipeline
 
-~~~text
-Coupang Partners product selection
-              |
-              v
-       Product analysis
-              |
-              v
- Concept and six-card storyboard
-              |
-              v
-      Text verification
-              |
-              v
- Local image candidate generation
-              |
-              v
- Image quality and semantic checks
-              |
-              v
-  Carousel composition (6 images)
-              |
-              v
-        Verification report
-              |
-              v
-        Optional Threads post
-~~~
+![Threads Carousel Studio pipeline](docs/diagrams/threads-carousel-pipeline.svg)
 
 ## Requirements
 
