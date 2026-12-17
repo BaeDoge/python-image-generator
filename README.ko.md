@@ -20,33 +20,7 @@ Threads Carousel Studio는 쿠팡 파트너스 상품을 자동으로 선택하�
 
 ## 처리 흐름
 
-~~~text
-쿠팡 파트너스 상품 선택
-          |
-          v
-       상품 분석
-          |
-          v
-컨셉 및 6장 스토리보드 기획
-          |
-          v
-       텍스트 검증
-          |
-          v
-로컬 이미지 후보 생성
-          |
-          v
-이미지 품질 및 의미 검증
-          |
-          v
-   6장 캐러셀 합성
-          |
-          v
-       검증 리포트
-          |
-          v
-    Threads 선택적 게시
-~~~
+![Threads Carousel Studio 제작 파이프라인](docs/diagrams/threads-carousel-pipeline.svg)
 
 ## 요구 사항
 
