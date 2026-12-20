@@ -1,5 +1,5 @@
 [project]
-name = "threads-coupang-bot"
+name = "threads-carousel-studio"
 version = "0.1.0"
 description = "로컬 LLM 기획과 GPU 이미지 생성을 활용한 Threads 캐러셀 콘텐츠 제작 워크플로"
 requires-python = ">=3.11,<3.13"
